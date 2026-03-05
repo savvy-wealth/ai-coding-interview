@@ -1,8 +1,8 @@
 {
-  "name": "Advisor Dashboard Interview",
+  "name": "Task Board Interview",
   "image": "mcr.microsoft.com/devcontainers/typescript-node:20",
   "postCreateCommand": "npm install",
-  "forwardPorts": [3001, 5173],
+  "forwardPorts": [3000],
   "customizations": {
     "vscode": {
       "settings": {
@@ -18,7 +18,6 @@
     }
   },
   "portsAttributes": {
-    "3001": { "label": "API Server", "onAutoForward": "silent" },
-    "5173": { "label": "Vite Frontend", "onAutoForward": "openBrowser" }
+    "3000": { "label": "Next.js", "onAutoForward": "openBrowser" }
   }
 }
