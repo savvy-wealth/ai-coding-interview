@@ -12,8 +12,6 @@ npm run dev
 
 ### Option B: Local
 ```bash
-git clone <this-repo>
-cd task-board
 npm install
 npm run dev
 ```
