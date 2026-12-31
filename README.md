@@ -16,7 +16,7 @@ git clone <this-repo>
 npm install
 npm run dev
 ```
-Requires Node 20+.
+Requires Node 20.9+.
 
 ## AI Tools
 You are encouraged to use AI tools (Copilot, Cursor, Claude, etc.) during this
